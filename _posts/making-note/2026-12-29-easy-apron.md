@@ -45,6 +45,12 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 앞치마 본판 1매, 허리끈 2매, 목끈 1매, 주머니 1매를 모두 재단합니다.
 
+* **목끈:** 가로 62cm × 세로 6cm (1매)
+
+* **허리끈:** 가로 80cm × 세로 10cm (2매)
+
+* **주머니:** 가로 30cm × 세로 22cm (1매) 본체 중앙 배치
+
 재단한 본판은 세로로 반 접어서 사진처럼 비뚤어지거나 튀어나오는 부분을 잘라내며 좌우 대칭을 깔끔하게 맞춰줍니다.
 
 ![본판, 허리끈, 목끈, 주머니를 재단한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step03.jpg)
