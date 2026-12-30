@@ -12,7 +12,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 곡선 처리나 까다로운 부자재 없이 직선 박기만으로 튼튼하게 완성하는 방법이고, 가운데에 2칸 주머니도 달아 실용성까지 챙겼습니다. 천천히 따라 해 보세요.
 
-![군더더기 없이 깔끔하게 완성된 초간단 앞치마 전체 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-01.jpg)
+![군더더기 없이 깔끔하게 완성된 초간단 앞치마 전체 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-main.jpg)
 
 ---
 
