@@ -26,6 +26,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 ![앞치마 제작치수 및 시접 안내]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-guide.png)
 
+
 ---
 
 ## 1단계: 본뜨기
@@ -35,6 +36,8 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 저는 기존 앞치마의 길이가 짧은 편이라 하단을 좀 더 길게 여유를 두어 재단했습니다. 제가 사용한 치수는 아래 사진에 표시해 두었으니 참고해 보세요.
 
 ![기존 앞치마를 원단 위에 올려두고 시접을 더해 본뜨는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step02.jpg)
+
+예) 가로길이는 65cm + 왼쪽시접 2cm + 오른쪽 시접 2cm를 합하여 69cm로 자르시면 됩니다.
 
 ---
 
