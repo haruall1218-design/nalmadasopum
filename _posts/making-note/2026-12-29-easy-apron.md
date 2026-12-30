@@ -64,9 +64,9 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 다림질을 마쳤으면 시접 부분을 사방 모두 직선으로 박음질합니다. 시접을 두 번 접어 박을 때는 다림질을 꼼꼼히 해 두어야 박는 동안 원단이 덜 밀리고 선이 반듯하게 잡힙니다.
 
-![본판 사방의 시접을 접어 다림질하고 박음질한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step05.jpg)
+![본판의 시접을 다림질 하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step05.jpg)
 
-![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step06.jpg)
+![본판을 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step06.jpg)
 
 ---
 
@@ -77,7 +77,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 테두리를 모두 박음질한 뒤, 손이 자주 닿는 주머니 상단 위쪽에는 박음질을 한 번 더 해서 튼튼하게 마감해 줍니다.
 
-![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step07.jpg)
+![주머니 만드는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step07.jpg)
 
 
 
@@ -89,9 +89,9 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 마지막으로 주머니 중앙에 세로로 한 번 더 박음질해 2칸으로 나누어 주면 휴대폰이나 손수건 등을 분리해 넣기 편합니다.
 
-![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step08.jpg)
+![주머니를 본판에 시침하여 고정한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step08.jpg)
 
-![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step09.jpg)
+![주머니 테두리를 박음질 한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step09.jpg)
 
 ---
 
@@ -99,7 +99,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 사진처럼 끈 양쪽 끝을 1cm 접어 다려준 뒤, 끈을 반 접어 다리고 다시 한 번 더 안으로 접어 넣어 4방 모두 박음질해 줍니다.
 
-![목끈과 허리끈을 접어 다린 뒤 사방 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step10.jpg)
+![목끈과 허리끈을 접어 다리는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step10.jpg)
 
 ![목끈과 허리끈을 접어 다린 뒤 사방 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step11.jpg)
 
@@ -125,8 +125,8 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 드디어 초간단 앞치마가 완성되었습니다. 기존 앞치마에서 아쉬웠던 길이를 딱 맞게 조절해 만드니 한결 편하게 입을 수 있을 것 같습니다. 주머니만 다른 배색 원단이나 체크무늬로 포인트를 주어도 분위기가 달라지니, 집에 남은 원단이 있다면 가볍게 한 번 만들어 보시는 것도 좋겠습니다.
 
-![완성된 핸드메이드 초간단 앞치마 착용 및 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-main.jpg)
+![완성된 핸드메이드 초간단 앞치마 착용 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-main.jpg)
 
-![완성된 핸드메이드 초간단 앞치마 착용 및 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step14.jpg)
+![완성된 핸드메이드 초간단 앞치마 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step14.jpg)
 
 [다른 제작 노트 모아보기](/tags/#제작노트)
