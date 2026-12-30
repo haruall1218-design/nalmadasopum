@@ -129,4 +129,4 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 ![완성된 핸드메이드 초간단 앞치마 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step14.jpg)
 
-[다른 제작 노트 모아보기](/tags/#제작노트)
+#### [🎁 '날마다 소품'의 다른 제작 노트 모아보기](/category/making-note/)
