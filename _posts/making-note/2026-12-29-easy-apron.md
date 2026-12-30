@@ -62,6 +62,8 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 ![본판 사방의 시접을 접어 다림질하고 박음질한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step05.jpg)
 
+![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step06.jpg)
+
 ---
 
 ## 4단계: 주머니 만들기
@@ -71,7 +73,9 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 테두리를 모두 박음질한 뒤, 손이 자주 닿는 주머니 상단 위쪽에는 박음질을 한 번 더 해서 튼튼하게 마감해 줍니다.
 
-![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step05.jpg)
+![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step07.jpg)
+
+
 
 ---
 
@@ -81,7 +85,9 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 마지막으로 주머니 중앙에 세로로 한 번 더 박음질해 2칸으로 나누어 주면 휴대폰이나 손수건 등을 분리해 넣기 편합니다.
 
-![앞치마 본판 중앙에 주머니를 고정하고 두 칸으로 나누어 박은 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step06.jpg)
+![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step08.jpg)
+
+![주머니 테두리를 접어 다리고 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step09.jpg)
 
 ---
 
@@ -89,7 +95,9 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 사진처럼 끈 양쪽 끝을 1cm 접어 다려준 뒤, 끈을 반 접어 다리고 다시 한 번 더 안으로 접어 넣어 4방 모두 박음질해 줍니다.
 
-![목끈과 허리끈을 접어 다린 뒤 사방 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step07.jpg)
+![목끈과 허리끈을 접어 다린 뒤 사방 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step10.jpg)
+
+![목끈과 허리끈을 접어 다린 뒤 사방 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step11.jpg)
 
 ---
 
@@ -97,7 +105,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 완성된 목끈을 앞치마 상단 목 부분 양쪽에 위치시켜 고정한 뒤 박음질합니다.
 
-![목끈을 앞치마 상단 목 부분 양쪽에 고정하여 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step08.jpg)
+![목끈을 앞치마 상단 목 부분 양쪽에 고정하여 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step12.jpg)
 
 ---
 
@@ -105,7 +113,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 허리끈 2개를 앞치마 양쪽 옆선에 고정하여 박음질합니다. 자주 잡아당겨 힘이 들어가는 부분이라 네모나 X자 모양으로 덧박아 주면 오래 써도 튼튼합니다.
 
-![허리끈을 앞치마 양쪽 옆선에 고정하여 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step09.jpg)
+![허리끈을 앞치마 양쪽 옆선에 고정하여 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step13.jpg)
 
 ---
 
@@ -113,6 +121,8 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 드디어 초간단 앞치마가 완성되었습니다. 기존 앞치마에서 아쉬웠던 길이를 딱 맞게 조절해 만드니 한결 편하게 입을 수 있을 것 같습니다. 주머니만 다른 배색 원단이나 체크무늬로 포인트를 주어도 분위기가 달라지니, 집에 남은 원단이 있다면 가볍게 한 번 만들어 보시는 것도 좋겠습니다.
 
-![완성된 핸드메이드 초간단 앞치마 착용 및 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-04.jpg)
+![완성된 핸드메이드 초간단 앞치마 착용 및 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-main.jpg)
+
+![완성된 핸드메이드 초간단 앞치마 착용 및 디테일 컷]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-14.jpg)
 
 [다른 제작 노트 모아보기](/tags/#제작노트)
