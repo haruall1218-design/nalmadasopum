@@ -47,18 +47,20 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 재단한 본판은 세로로 반 접어서 사진처럼 비뚤어지거나 튀어나오는 부분을 잘라내며 좌우 대칭을 깔끔하게 맞춰줍니다.
 
-![본판, 허리끈, 목끈, 주머니를 재단하고 본판 대칭을 맞추는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step03.jpg)
+![본판, 허리끈, 목끈, 주머니를 재단한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step03.jpg)
+
+![본판의 대칭을 맞추는 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step04.jpg)
 
 ---
 
 ## 3단계: 앞치마 본판 박음질하기
 
-* **하단을 제외한 나머지 면:** 1cm 접어서 다린 후, 다시 1cm 더 접어서 시접을 다려줍니다.
-* **앞치마 본판의 하단:** 2cm 접어서 다린 후, 다시 2cm 접어서 시접을 다립니다.
+* **하단을 제외한 나머지 3면 :** 1cm 접어서 다린 후, 다시 1cm 더 접어서 시접을 다려줍니다.
+* **앞치마 본판의 하단 :** 2cm 접어서 다린 후, 다시 2cm 접어서 시접을 다립니다.
 
 다림질을 마쳤으면 시접 부분을 사방 모두 직선으로 박음질합니다. 시접을 두 번 접어 박을 때는 다림질을 꼼꼼히 해 두어야 박는 동안 원단이 덜 밀리고 선이 반듯하게 잡힙니다.
 
-![본판 사방의 시접을 접어 다림질하고 박음질한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step04.jpg)
+![본판 사방의 시접을 접어 다림질하고 박음질한 모습]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step05.jpg)
 
 ---
 
