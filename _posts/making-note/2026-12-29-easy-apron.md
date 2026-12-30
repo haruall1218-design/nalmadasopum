@@ -24,7 +24,7 @@ image: "/assets/images/making-note/261229-easy-apron-tutorial-main.jpg"
 
 앞치마는 자주 세탁하게 되는 소품인 만큼 재단하기 전에 원단을 미리 물세탁(선세탁)해 두면 완성 후 줄어드는 일을 줄일 수 있습니다.
 
-![앞치마 제작용 원단과 기존 앞치마, 도구들]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-step01.jpg)
+![앞치마 제작치수 및 시접 안내]({{ site.kor_url }}/assets/images/making-note/261229-easy-apron-tutorial-guide.png)
 
 ---
 
