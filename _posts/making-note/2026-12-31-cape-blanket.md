@@ -32,7 +32,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 재단한 뒤에는 4면의 모서리를 모두 둥글게 잘라냅니다. 사진처럼 집에 있는 둥근 그릇을 모서리에 대고 곡선을 그린 뒤 따라 잘라내면 모양이 일정하고 작업하기 훨씬 간편합니다.
 
-![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step01.jpg)
+![안감과 겉감을 놓은 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step01.jpg)
 
 ![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step02.jpg)
 
