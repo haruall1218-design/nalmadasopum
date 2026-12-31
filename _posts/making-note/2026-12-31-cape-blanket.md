@@ -13,7 +13,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 평소에는 무릎 담요로 넓게 펴서 덮을 수 있고, 앞쪽 단추만 채우면 어깨부터 등까지 따뜻하게 감싸는 망토가 되는 실용적인 구조입니다. 두꺼운 털 원단을 다루는 과정과 바이어스로 깔끔하게 마감하는 방법을 차근차근 정리해 보았습니다.
 
 ![완성된 망토형 무릎 담요의 전체 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg)
-
+<ai생성형 이미지로 만들어 보았습니다.>
 ---
 
 ## 준비물
