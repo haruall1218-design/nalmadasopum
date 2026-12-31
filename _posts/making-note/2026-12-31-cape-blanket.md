@@ -100,7 +100,6 @@ ai생성형 이미지로 만들어 보았습니다.
 
 ![마무리한 안감의 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step11.jpg)
 
-![완성된 망토형 무릎 담요의 전체 모습 2]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg)
 
 
 #### [🎁 '날마다 소품'의 다른 제작 노트 모아보기](/category/making-note/)
