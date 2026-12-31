@@ -34,7 +34,13 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 재단한 뒤에는 4면의 모서리를 모두 둥글게 잘라냅니다. 사진처럼 집에 있는 둥근 그릇을 모서리에 대고 곡선을 그린 뒤 따라 잘라내면 모양이 일정하고 작업하기 훨씬 간편합니다.
 
+![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step01.jpg)
+
 ![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step02.jpg)
+
+![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step03.jpg)
+
+
 
 ---
 
@@ -42,7 +48,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 담요 크기가 크고 털 원단이 두꺼워 미싱에 바로 올리면 쉽게 밀릴 수 있습니다. 테두리 안쪽으로 큼직큼직하게 손시침질을 해서 겉감과 안감을 먼저 단단히 고정해 줍니다.
 
-![두꺼운 원단이 밀리지 않도록 테두리 안쪽을 크게 시침한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step03.jpg)
+![두꺼운 원단이 밀리지 않도록 테두리 안쪽을 크게 시침한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step04.jpg)
 
 ---
 
@@ -52,7 +58,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 1차 박음질이 끝난 뒤에는 뒷면의 털 원단이 바깥으로 삐져나온 부분이 있는지 확인하고 가위로 말끔히 잘라 정리해 줍니다.
 
-![테두리에서 0.5cm 안쪽으로 1차 박음질하고 삐져나온 털 원단을 정리한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step04.jpg)
+![테두리에서 0.5cm 안쪽으로 1차 박음질하고 삐져나온 털 원단을 정리한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step05.jpg)
 
 ---
 
@@ -62,7 +68,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 2. 바이어스를 바깥쪽(겉면)으로 돌려 한 번 접어 감싼 뒤, 테두리를 따라 박음질하며 마무리합니다.
 3. 바이어스 박음이 모두 끝나면 처음에 고정해 두었던 임시 시침실을 뜯어 제거해 줍니다.
 
-![원단 테두리에 바이어스를 대고 박음질해 깔끔하게 마감한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step05.jpg)
+![원단 테두리에 바이어스를 대고 박음질해 깔끔하게 마감한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step06.jpg)
 
 ---
 
@@ -70,7 +76,11 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 완성된 담요를 사진처럼 어깨에 걸치는 망토 모양으로 잡아둔 뒤, 앞쪽 여밈 부분에 **10cm 간격**으로 똑딱단추를 달아줍니다.
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step06.jpg)
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step07.jpg)
+
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08.jpg)
+
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08-1.jpg)
 
 ---
 
@@ -78,7 +88,6 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 단추를 채우고 움직일 때 담요가 흘러내리지 않도록 잡아주고 싶다면, 사진처럼 팔이 지나가는 아랫부분 양쪽에도 똑딱단추를 추가로 달아주어 활용도를 높일 수 있습니다.
 
-![필요에 따라 팔 부분에도 똑딱단추를 달아 마무리한 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step07.jpg)
 
 ---
 
@@ -86,6 +95,11 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 어깨에 무리 없이 툭 걸쳐서 단추만 톡톡 채우면 따뜻하게 감싸주는 망토형 무릎 담요가 완성되었습니다. 부피가 큰 만큼 바이어스 작업을 할 때 손이 조금 많이 가긴 했지만, 어머니께서 수술 후 회복하시는 동안 따뜻하게 잘 덮으실 수 있을 것 같아 뿌듯한 작업이었습니다.
 
-![똑딱단추를 채워 완성한 망토형 무릎 담요]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-02.jpg)
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step09.jpg)
+
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step10.jpg)
+
+![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step11.jpg)
+
 
 [다른 제작 노트 모아보기](/tags/#제작노트)
