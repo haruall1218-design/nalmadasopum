@@ -34,7 +34,7 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 ![안감과 겉감을 놓은 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step01.jpg)
 
-![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step02.jpg)
+![겉감과 안감을 겹쳐 펼친 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step02.jpg)
 
 ![겉감과 안감을 겹쳐 펼친 뒤 그릇을 이용해 모서리를 둥글게 재단하는 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step03.jpg)
 
@@ -76,9 +76,9 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 ![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step07.jpg)
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08.jpg)
+![반으로 접어 똑딱단추의 위치를 나타낸 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08.jpg)
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08-1.jpg)
+![반으로 접어 똑딱단추의 위치를 그림으로 나타낸 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step08-1.jpg)
 
 ---
 
@@ -93,13 +93,13 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 어깨에 무리 없이 툭 걸쳐서 단추만 톡톡 채우면 따뜻하게 감싸주는 망토형 무릎 담요가 완성되었습니다. 부피가 큰 만큼 바이어스 작업을 할 때 손이 조금 많이 가긴 했지만, 어머니께서 수술 후 회복하시는 동안 따뜻하게 잘 덮으실 수 있을 것 같아 뿌듯한 작업이었습니다.
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step09.jpg)
+![마무리하여 접은 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step09.jpg)
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step10.jpg)
+![마무리하여 접은 모습 2]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step10.jpg)
 
-![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step11.jpg)
+![마무리한 안감의 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step11.jpg)
 
-![완성된 망토형 무릎 담요의 전체 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg)
+![완성된 망토형 무릎 담요의 전체 모습 2]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg)
 
 
 [다른 제작 노트 모아보기](/tags/#제작노트)
