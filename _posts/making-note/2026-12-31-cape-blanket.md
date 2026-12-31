@@ -18,11 +18,9 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 
 ## 준비물
 
-* **원단:** 겉감 1장, 안감(털 원단) 1장 (가로 150cm × 세로 85cm)
+* **원단:** 겉감(극세사 원단) 1장, 안감(털 원단) 1장 (가로 150cm × 세로 85cm)
 * **부자재:** 바이어스 테이프, 똑딱단추
 * **도구:** 미싱, 재단 가위, 시침실과 바늘(또는 시침핀), 수성펜(또는 초크), 둥근 그릇(모서리용)
-
-![망토형 무릎 담요 제작에 사용한 원단과 바이어스, 똑딱단추]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step01.jpg)
 
 ---
 
@@ -100,6 +98,8 @@ image: "/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg"
 ![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step10.jpg)
 
 ![망토 모양으로 잡은 뒤 앞쪽 여밈 부분에 10cm 간격으로 똑딱단추를 단 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-step11.jpg)
+
+![완성된 망토형 무릎 담요의 전체 모습]({{ site.kor_url }}/assets/images/making-note/261231-cape-blanket-tutorial-main.jpg)
 
 
 [다른 제작 노트 모아보기](/tags/#제작노트)
