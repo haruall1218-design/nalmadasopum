@@ -29,7 +29,7 @@ image: "/assets/images/making-note/270101-sochang-dishcloth-tutorial-main.jpg"
 
 자른 원단을 반으로 접고, 올이 풀리거나 들쭉날쭉한 끝부분은 깔끔하게 정리해 잘라냅니다.
 
-![소창 원단을 반으로 접어 끝부분을 정리하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step01.jpg)
+![소창 원단을 펼친 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step01.jpg)
 
 
 
@@ -37,11 +37,11 @@ image: "/assets/images/making-note/270101-sochang-dishcloth-tutorial-main.jpg"
 
 ## 2단계: 박음질하기
 
-반 접은 소창 행주는 사진처럼 한쪽 부분에 **약 10cm 정도 창구멍을 남겨두고** 나머지 테두리를 따라 박음질합니다.
+반 접은 소창 행주는 사진처럼 한쪽 부분에 **약 8cm 정도 창구멍을 남겨두고** 나머지 테두리를 따라 박음질합니다.
 
 ![소창 원단을 반으로 접어 끝부분을 정리하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step02.jpg)
 
-![창구멍 약 10cm를 남겨두고 박음질한 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step03.jpg)
+![창구멍 약 8cm를 남겨두고 박음질 하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step03.jpg)
 
 
 
@@ -53,31 +53,32 @@ image: "/assets/images/making-note/270101-sochang-dishcloth-tutorial-main.jpg"
 
 전체를 뒤집었으면 손으로 형태를 반듯하게 펴고 다리미로 깔끔하게 다려줍니다.
 
-![소창 원단을 반으로 접어 끝부분을 정리하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step04.jpg)
+![모서리를 잘 뒤집은 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step04.jpg)
 
-![소창 모서리를 직각으로 잡아 뒤집고 다림질하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step05.jpg)
+![다림질 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step05.jpg)
 
 ---
 
 ## 4단계: 테두리 박음질하기
 
-1. 사진처럼 창구멍이 있는 쪽의 시접을 안으로 잘 여며 잡은 뒤, 바깥 끝에서 **0.2cm 안쪽**으로 1차 박음질합니다.
-2. 1차로 박은 선에서 **약 0.8cm 안쪽**으로 한 줄 더 박음질합니다. 이렇게 테두리를 2줄로 박아두면 여러 번 빨아 써도 행주가 쉽게 틀어지지 않고 튼튼합니다.
+사진처럼 창구멍이 있는 쪽의 시접을 안으로 잘 여며 잡은 뒤, 바깥 끝에서 **0.2cm 안쪽**으로 1차 박음질합니다.
 
-![테두리를 2줄로 박음질해 튼튼하게 마감하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step06.jpg)
+1차로 박은 선에서 **약 0.8cm 안쪽**으로 한 줄 더 박음질합니다. 이렇게 테두리를 2줄로 박아두면 여러 번 빨아 써도 행주가 쉽게 틀어지지 않고 튼튼합니다.
 
-![소창 원단을 반으로 접어 끝부분을 정리하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step07.jpg)
+![소창의 창구멍을 여민 후 1차 박음질 하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step06.jpg)
+
+![1차 박음질에서 0.8cm 안쪽으로 2차 박음질 하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step07.jpg)
 
 ---
 
 ## 5단계: 3등분 지점 박음질하기
 
-1. 테두리를 두 번 박아 마감한 행주를 **3등분**으로 접어 줍니다.
-2. 접힌 선을 따라 직선으로 박음질해 주면 행주 형태가 탄탄하게 고정됩니다.
+테두리를 두 번 박아 마감한 행주를 **3등분**으로 접어 줍니다.
+접힌 선을 따라 직선으로 박음질해 주면 행주 형태가 탄탄하게 고정됩니다.
 
 ![행주를 3등분으로 접어 선을 따라 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step08.jpg)
 
-![행주를 3등분으로 접어 선을 따라 박음질하는 모습]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step08-1.jpg)
+![소창행주 박음질 가이드]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step08-1.jpg)
 
 ---
 
@@ -94,14 +95,15 @@ image: "/assets/images/making-note/270101-sochang-dishcloth-tutorial-main.jpg"
 드디어 보송보송한 소창 행주가 완성되었습니다. 
 처음 완성한 소창행주는 한번 삶아 주는 길들이기 과정을 거쳐야 합니다. 삶고 말리기를 반복할수록 부드럽고 흡수력이 좋아지니 여러 장 만들어 주방에서 번갈아 써 보시면 좋겠습니다.
 
-![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-step10.jpg)
+![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step10.jpg)
 
-![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-step14.jpg)
+![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step14.jpg)
 
-![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-step11.jpg)
+![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step11.jpg)
 
-![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-step12.jpg)
+![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step12.jpg)
 
-![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-step13.jpg)
+![완성되어 단정하게 개어 둔 자수 소창행주]({{ site.kor_url }}/assets/images/making-note/270101-sochang-dishcloth-tutorial-step13.jpg)
 
-[다른 제작 노트 모아보기](/tags/#제작노트)
+
+#### [🎁 '날마다 소품'의 다른 제작 노트 모아보기](/category/making-note/)
